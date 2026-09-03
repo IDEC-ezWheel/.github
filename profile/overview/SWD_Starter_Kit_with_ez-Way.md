@@ -9,7 +9,7 @@ This version of the Starter Kit comes with the ez-Way® software featuring SLAM 
 Watch our unboxing video : [[Unboxing] SWD Starter Kit with ez-Way®](https://www.youtube.com/watch?v=u4UtdJH32FA)
 
 | ![SWD® Starter Kit with ez-Way®](https://www.ez-wheel.com/storage/card-product-variation/ew2a-skxxx-ez-way-28082025.png) |
-| - |
+| :-: |
 | [SWD® Starter Kit with ez-Way®](https://www.ez-wheel.com/en/development-kit-for-agv-and-amr) |
 
 <!--
