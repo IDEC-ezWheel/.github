@@ -7,7 +7,7 @@ The SWD® Starter Kit with ROS is designed to facilitate and accelerate the deve
 This version of the Starter Kit comes with ROS open-source middleware and the drivers for the control of the platform.
 
 | ![SWD® Starter Kit with ROS](https://www.ez-wheel.com/storage/card-product-variation/ew2a-skxxx-ros-28082025.png) |
-| - |
+| :-: |
 | [SWD® Starter Kit with ROS](https://www.ez-wheel.com/en/development-kit-for-agv-and-amr) |
 
 ## Resources
